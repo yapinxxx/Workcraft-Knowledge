@@ -1,0 +1,12 @@
+private/
+local/
+generated/
+.env
+*.env
+__pycache__/
+*.pyc
+.venv/
+*.log
+*.bundle
+*.patch
+!workcraft.env
